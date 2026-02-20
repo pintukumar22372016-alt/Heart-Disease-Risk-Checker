@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Heart Disease Prediction</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <style>
+        body {
+            background-image: url("{{ url_for('static', filename='heart.jpg') }}");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>❤️ Heart Disease Risk Checker</h2>
+
+    <form action="/predict" method="post">
+
+        <label>Age</label>
+        <input type="number" name="age" required>
+        <small class="hint">Enter your age (e.g., 45)</small>
+
+        <label>Gender</label>
+        <select name="sex" required>
+            <option value="">Select</option>
+            <option value="1">Male</option>
+            <option value="0">Female</option>
+        </select>
+
+        <label>Blood Pressure</label>
+        <input type="number" name="trestbps" required>
+        <small class="hint">Normal range: 90-120</small>
+
+        <label>Cholesterol Level</label>
+        <input type="number" name="chol" required>
+        <small class="hint">Normal below 200</small>
+
+        <label>Maximum Heart Rate</label>
+        <input type="number" name="thalach" required>
+
+        <label>Do You Have Diabetes?</label>
+        <select name="fbs" required>
+            <option value="">Select</option>
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <label>Chest Pain During Exercise?</label>
+        <select name="exang" required>
+            <option value="">Select</option>
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <button type="submit">Check Risk</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

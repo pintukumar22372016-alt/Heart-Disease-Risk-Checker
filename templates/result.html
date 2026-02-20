@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body style="
+    margin:0;
+    padding:0;
+    font-family: Arial, sans-serif;
+    background-image: url('/static/heart.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+">
+
+<div class="result-container">
+
+    <div class="result-card {{ color }}">
+
+        <span class="badge {{ color }}">
+            {{ result }}
+        </span>
+
+        <p style="margin-top:20px;">
+            {{ advice }}
+        </p>
+
+        <a href="/">
+            <button type="button">Go Back</button>
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
